@@ -40,3 +40,27 @@ The same checks run on Launchplane train candidates. Renovate proposes
 `bd-to-avp` release updates with the source archive URL and SHA-256.
 Routine updates follow the shared Renovate schedule and release-age rules.
 Security updates remain separate.
+
+## Security reporting
+
+Use the repository's [security policy](https://github.com/cbusillo/homebrew-tap/security/policy) to report a vulnerability.
+
+Include the affected formula name.
+
+### Supported versions
+
+Security fixes target the current `main` branch. There are no separate
+supported release lines.
+
+### Scope
+
+Relevant reports include:
+
+- a formula downloading from an unexpected source or without checksum
+  verification;
+- install steps that change files outside the Homebrew prefix; and
+- GitHub Actions supply-chain problems in this tap.
+
+Problems in an installed program itself belong to that program's project,
+for example [BD_to_AVP](https://github.com/cbusillo/BD_to_AVP/security).
+Problems in Homebrew itself should go to Homebrew.
